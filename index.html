@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Jibin – Creative Art Director & Designer. Premium portfolio showcasing branding, visual storytelling, and creative direction." />
+  <meta name="keywords" content="Art Director, Designer, Portfolio, Branding, Creative" />
+  <meta property="og:title" content="JIBIN — Art Director" />
+  <meta property="og:description"
+    content="Premium personal portfolio of Jibin – Creative Art Director & Visual Designer" />
+  <title>JIBIN — Art Director</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&family=Montserrat:wght@200;300;400;600;700;900&family=Poppins:ital,wght@0,300;0,400;0,600;1,300&display=swap"
+    rel="stylesheet" />
+
+  <!-- tsParticles CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ============================================================
+       NOISE / GRAIN OVERLAY
+  ============================================================ -->
+  <canvas id="grain-canvas" aria-hidden="true"></canvas>
+
+  <!-- ============================================================
+       PARTICLES BACKGROUND
+  ============================================================ -->
+  <div id="tsparticles" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <nav class="nav" id="navbar">
+    <div class="nav__logo">
+      <span class="nav__logo-mark">J</span>
+      <span class="nav__logo-text">JIBIN JOHNSON</span>
+    </div>
+    <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__links" id="nav-links">
+      <li><a href="#hero" class="nav__link" data-text="Home">Home</a></li>
+
+      <li><a href="#skills" class="nav__link" data-text="Skills">Skills</a></li>
+      <li><a href="#Projects" class="nav__link" data-text="Projects">projects</a></li>
+      <li><a href="#about" class="nav__link" data-text="About">About</a></li>
+      <li><a href="#contact" class="nav__link nav__link--cta" data-text="Contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ============================================================
+       HERO SECTION
+  ============================================================ -->
+  <section class="hero" id="hero">
+
+    <!-- Background animated gradient -->
+    <div class="hero__bg-gradient" aria-hidden="true"></div>
+
+    <!-- Horizontal scan lines -->
+    <div class="hero__scanlines" aria-hidden="true"></div>
+
+    <!-- Portrait -->
+    <div class="hero__portrait-wrap" id="portrait-parallax">
+      <div class="hero__portrait-glow" aria-hidden="true"></div>
+      <img src="jibi.jpeg" alt="Jibin – Art Director" class="hero__portrait" id="hero-portrait" loading="eager" />
+      <div class="hero__portrait-overlay" aria-hidden="true"></div>
+    </div>
+
+    <!-- Text block -->
+    <div class="hero__text">
+      <p class="hero__eyebrow reveal-up">DATA ANALYST &nbsp;/&nbsp; DATA SCIENTIST</p>
+      <h1 class="hero__name reveal-up" id="hero-name">JIBIN J</h1>
+      <div class="hero__title-wrap reveal-up">
+        <span class="hero__title-line"></span>
+        <p class="hero__title" id="typing-target">DATA ANALYST</p>
+        <span class="hero__title-line"></span>
+      </div>
+      <p class="hero__desc reveal-up">
+        From complex data to clear stories.<br />
+        where insights meet impact and intelligence.
+      </p>
+      <div class="hero__cta-row reveal-up">
+        <a href="#journey" class="btn btn--primary" id="btn-work">View Work</a>
+        <a href="#contact" class="btn btn--ghost" id="btn-contact">Let's Talk</a>
+      </div>
+    </div>
+
+    <!-- Floating stat chips -->
+    <div class="hero__chips" aria-hidden="true">
+      <div class="chip chip--tl reveal-up" style="--delay:.6s">
+        <span class="chip__number">2+</span>
+        <span class="chip__label">Years<br />freelance</span>
+      </div>
+      <div class="chip chip--tr reveal-up" style="--delay:.8s">
+        <span class="chip__number">50+</span>
+        <span class="chip__label">Projects<br />Delivered</span>
+      </div>
+      <div class="chip chip--bl reveal-up" style="--delay:1s">
+        <span class="chip__number">10+</span>
+        <span class="chip__label">Happy<br />Clients</span>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero__scroll" aria-label="Scroll down">
+      <div class="hero__scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+
+  </section>
+
+  <!-- ============================================================
+       GLASS CARDS ROW  (Journey + Education/Skills)
+  ============================================================ -->
+  <section class="cards-section" id="cards-section">
+    <div class="cards-grid">
+
+      <!-- LEFT — Creative Journey -->
+      <article class="glass-card glass-card--journey reveal-left" id="journey">
+        <div class="glass-card__header">
+          <span class="glass-card__tag">Works</span>
+          <h2 class="glass-card__title">projects</h2>
+        </div>
+        <ol class="timeline">
+          <li class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__body">
+              <span class="timeline__year">2024 — Present</span>
+              <strong class="timeline__role">Senior Art Director</strong>
+              <span class="timeline__company">Studio Black Infinity</span>
+              <p class="timeline__desc">Led brand strategy and visual systems for global campaigns across MENA & South
+                Asia markets.</p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__body">
+              <span class="timeline__year">2022 — 2024</span>
+              <strong class="timeline__role">Creative Lead</strong>
+              <span class="timeline__company">Ogilvy Dubai</span>
+              <p class="timeline__desc">Spearheaded creative direction for luxury & FMCG accounts, delivering
+                award-winning campaigns.</p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__body">
+              <span class="timeline__year">2020 — 2022</span>
+              <strong class="timeline__role">Graphic Designer</strong>
+              <span class="timeline__company">Freelance / Remote</span>
+              <p class="timeline__desc">Worked with 30+ international clients on branding, print, and digital design
+                projects.</p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__body">
+              <span class="timeline__year">2018 — 2020</span>
+              <strong class="timeline__role">Junior Designer</strong>
+              <span class="timeline__company">Creative Minds Agency</span>
+              <p class="timeline__desc">Honed craft in visual communication, typography, and brand identity design.</p>
+            </div>
+          </li>
+        </ol>
+      </article>
+
+      <!-- RIGHT — Education + Skills -->
+      <div class="right-col">
+
+        <article class="glass-card glass-card--edu reveal-right" id="skills">
+          <div class="glass-card__header">
+            <span class="glass-card__tag">Background</span>
+            <h2 class="glass-card__title">Education</h2>
+          </div>
+          <ul class="edu-list">
+            <li class="edu-item">
+              <span class="edu-item__icon">🎓</span>
+              <div>
+                <strong>Bachelor of Computer Applications</strong>
+                <span>Madras University &nbsp;·&nbsp; 2023 - 2026</span>
+              </div>
+            </li>
+            <li class="edu-item">
+              <span class="edu-item__icon">📜</span>
+              <div>
+                <strong>Post Graduate Diploma in Data Science</strong>
+                <span>Edure Trivandrum &nbsp;·&nbsp; 2023 - 2025</span>
+              </div>
+            </li>
+            <li class="edu-item">
+              <span class="edu-item__icon">🏆</span>
+              <div>
+                <strong>Higher Secondary in Biolagical Science</strong>
+                <span>St Marys HSS School Vizhinjam &nbsp;·&nbsp; 2019 - 2022</span>
+              </div>
+            </li>
+          </ul>
+        </article>
+
+        <article class="glass-card glass-card--skills reveal-right" style="--delay:.2s">
+          <div class="glass-card__header">
+            <span class="glass-card__tag">Expertise</span>
+            <h2 class="glass-card__title">Skills</h2>
+          </div>
+          <div class="skills-grid">
+            <div class="skill-tag">Python</div>
+            <div class="skill-tag">Machine Learning</div>
+            <div class="skill-tag">Deep Learning</div>
+            <div class="skill-tag">Image Processing</div>
+            <div class="skill-tag">NLP</div>
+            <div class="skill-tag">Data Analysis & Visualization</div>
+            <div class="skill-tag">Excel</div>
+            <div class="skill-tag">SQL</div>
+            <div class="skill-tag">Power BI</div>
+            <div class="skill-tag">Tableau</div>
+            <div class="skill-tag">HTML & CSS</div>
+            <div class="skill-tag">Bootstrap</div>
+
+          </div>
+          <div class="skill-bars">
+            <div class="skill-bar">
+              <div class="skill-bar__info"><span>Brand Identity</span><span>95%</span></div>
+              <div class="skill-bar__track">
+                <div class="skill-bar__fill" data-width="95"></div>
+              </div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__info"><span>Python</span><span>92%</span></div>
+              <div class="skill-bar__track">
+                <div class="skill-bar__fill" data-width="92"></div>
+              </div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__info"><span>Data Science</span><span>80%</span></div>
+              <div class="skill-bar__track">
+                <div class="skill-bar__fill" data-width="80"></div>
+              </div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__info"><span>Excel</span><span>78%</span></div>
+              <div class="skill-bar__track">
+                <div class="skill-bar__fill" data-width="78"></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       BOTTOM GLASS CARDS  (Portfolio + Clients + Creative DNA)
+  ============================================================ -->
+  <section class="bottom-cards">
+    <div class="bottom-cards__grid">
+
+      <!-- Portfolio CTA card -->
+      <article class="glass-card glass-card--portfolio reveal-up" id="portfolio-card">
+        <div class="glass-card__header">
+          <span class="glass-card__tag">Work</span>
+          <h2 class="glass-card__title">Portfolio</h2>
+        </div>
+        <p class="glass-card__body">Explore curated projects across branding, editorial, digital, and motion design.</p>
+        <div class="portfolio-links">
+          <a href="https://www.behance.net" target="_blank" rel="noopener" class="portfolio-link" id="behance-link">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+              <path
+                d="M22 7h-7V5h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-1.729-5.564-5.675 0-3.91 2.325-5.92 5.466-5.92 3.082 0 4.964 1.782 5.375 4.426.078.506.109 1.188.095 2.14H15.97c.13 1.202.483 1.82 1.562 1.82.783 0 1.318-.3 1.586-.87h3.081zm-7.26-4.798c-.073-1.141-.478-1.888-1.673-1.888-1.176 0-1.652.774-1.739 1.888h3.412zM8.954 7H1v10h7.954c1.928 0 4.049-1.001 4.049-3.778 0-1.571-.683-2.478-2.008-2.85 1.048-.457 1.671-1.302 1.671-2.597C12.666 5.849 10.906 7 8.954 7zm-3.95 4.004h3.285c.879 0 1.44.488 1.44 1.282 0 .823-.561 1.286-1.44 1.286H5.004v-2.568zm0 5.087h3.492c1.017 0 1.594-.539 1.594-1.441 0-.905-.577-1.444-1.594-1.444H5.004v2.885z" />
+
+            </svg>
+            Behance
+          </a>
+          <a href="https://www.dribbble.com" target="_blank" rel="noopener" class="portfolio-link" id="dribbble-link">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+              <path
+                d="M12 24C5.385 24 0 18.615 0 12S5.385 0 12 0s12 5.385 12 12-5.385 12-12 12zm10.12-10.358c-.35-.11-3.17-.953-6.384-.438 1.34 3.684 1.887 6.684 1.992 7.308 2.3-1.555 3.936-4.02 4.395-6.87zm-6.115 7.808c-.153-.9-.75-4.032-2.19-7.77l-.066.02c-5.79 2.015-7.86 6.025-8.04 6.4 1.73 1.358 3.92 2.166 6.29 2.166 1.42 0 2.77-.29 4.01-.814zm-9.77-2.708c.24-.513 3.277-6.212 8.39-7.95a22.43 22.43 0 00-.86-1.8c-5.01 1.493-9.887 1.43-10.286 1.42a10.087 10.087 0 00-.44 3.012 9.965 9.965 0 003.196 5.318zm-3.554-6.725c.41.01 4.512.006 9.256-1.38C9.95 8.07 8.86 6.17 7.73 4.484 5.08 5.995 3.06 8.5 2.68 11.017zm6.477-8.29c1.178 1.707 2.268 3.638 3.22 5.62 3.05-1.14 4.34-2.872 4.5-3.1a9.96 9.96 0 00-7.72-2.52zm8.35 3.538c-.19.25-1.61 2.073-4.77 3.363.2.41.39.82.57 1.25.06.15.12.3.18.46 3.38-.424 6.75.257 7.1.325a9.965 9.965 0 00-3.08-5.398z" />
+            </svg>
+            Dribbble
+          </a>
+        </div>
+      </article>
+
+      <!-- Mega Clients -->
+      <article class="glass-card glass-card--clients reveal-up" id="clients" style="--delay:.15s">
+        <div class="glass-card__header">
+          <span class="glass-card__tag">Trusted By</span>
+          <h2 class="glass-card__title">Mega Clients</h2>
+        </div>
+        <div class="clients-grid">
+          <div class="client-logo" title="Apple">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+              <path
+                d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" />
+            </svg>
+            <span>Apple</span>
+          </div>
+          <div class="client-logo" title="Google">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+              <path
+                d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"
+                fill="#4285F4" />
+              <path
+                d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"
+                fill="#34A853" />
+              <path
+                d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"
+                fill="#FBBC05" />
+              <path
+                d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"
+                fill="#EA4335" />
+            </svg>
+            <span>Google</span>
+          </div>
+          <div class="client-logo" title="Nike">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+              <path
+                d="M21 8.719L7.836 14.303C6.74 14.768 5.818 15 5.075 15c-.836 0-1.445-.295-1.819-.884-.485-.76-.273-1.982.559-3.272.494-.762 1.425-1.65 2.679-2.443-.655 1.296-.935 2.45-.607 3.006.108.18.295.297.49.297.093 0 .189-.022.286-.067L21 8.719z" />
+            </svg>
+            <span>Nike</span>
+          </div>
+          <div class="client-logo" title="Samsung">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+              <path
+                d="M11.998 0C5.372 0 0 5.372 0 12s5.372 12 11.998 12C18.628 24 24 18.628 24 12S18.628 0 11.998 0zm3.768 16.2h-1.692l-2.544-4.044v4.044H9.918V7.8h1.692l2.532 4.044V7.8h1.624v8.4z" />
+            </svg>
+            <span>Samsung</span>
+          </div>
+          <div class="client-logo" title="Spotify">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+              <path
+                d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z" />
+            </svg>
+            <span>Spotify</span>
+          </div>
+          <div class="client-logo" title="Adobe">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+              <path
+                d="M13.966 22.624l-1.69-4.281H8.122l3.892-9.144 5.662 13.425zM8.884 1.376H0v21.248zm6.23 0H24v21.248z" />
+            </svg>
+            <span>Adobe</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Creative DNA -->
+      <article class="glass-card glass-card--dna reveal-right" id="about">
+        <div class="glass-card__header">
+          <span class="glass-card__tag">About</span>
+          <h2 class="glass-card__title">Creative DNA</h2>
+        </div>
+        <p class="dna-desc">
+          I believe design is the silent ambassador of your brand. My approach fuses raw creative instinct with
+          strategic thinking — every pixel, every word, every frame is intentional.
+        </p>
+        <div class="dna-stats">
+          <div class="dna-stat">
+            <span class="dna-stat__num" data-target="120">0</span>
+            <span class="dna-stat__label">Projects</span>
+          </div>
+          <div class="dna-stat">
+            <span class="dna-stat__num" data-target="6">0</span>
+            <span class="dna-stat__label">Years</span>
+          </div>
+          <div class="dna-stat">
+            <span class="dna-stat__num" data-target="15">0</span>
+            <span class="dna-stat__label">Awards</span>
+          </div>
+          <div class="dna-stat">
+            <span class="dna-stat__num" data-target="40">0</span>
+            <span class="dna-stat__label">Clients</span>
+          </div>
+        </div>
+        <div class="dna-pillars">
+          <span class="dna-pillar">Minimalism</span>
+          <span class="dna-pillar">Boldness</span>
+          <span class="dna-pillar">Precision</span>
+          <span class="dna-pillar">Emotion</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT SECTION
+  ============================================================ -->
+  <section class="contact-section" id="contact">
+    <div class="contact__inner">
+      <p class="contact__eyebrow reveal-up">Get In Touch</p>
+      <h2 class="contact__heading reveal-up">Let's Create<br /><em>Something</em> Extraordinary.</h2>
+      <p class="contact__sub reveal-up">Open for collaborations, freelance projects, and creative partnerships.</p>
+      <form class="contact__form reveal-up" id="contact-form" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" autocomplete="name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" autocomplete="email" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="What are we creating?" required />
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..."
+            required></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full" id="form-submit">Send Message →</button>
+        <p class="form-feedback" id="form-feedback" aria-live="polite"></p>
+      </form>
+      <div class="contact__links reveal-up">
+        <a href="mailto:jibin@example.com" class="contact-link" id="email-link">jibin@example.com</a>
+        <span class="contact-divider">|</span>
+        <a href="https://linkedin.com" target="_blank" rel="noopener" class="contact-link"
+          id="linkedin-link">LinkedIn</a>
+        <span class="contact-divider">|</span>
+        <a href="https://instagram.com" target="_blank" rel="noopener" class="contact-link"
+          id="instagram-link">Instagram</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <span class="footer__logo">JIBIN</span>
+      <p class="footer__copy">© 2026 Jibin. All rights reserved. Crafted with intention.</p>
+      <div class="footer__socials">
+        <a href="https://behance.net" target="_blank" rel="noopener" id="footer-behance" aria-label="Behance">Be</a>
+        <a href="https://dribbble.com" target="_blank" rel="noopener" id="footer-dribbble" aria-label="Dribbble">Dr</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener" id="footer-linkedin" aria-label="LinkedIn">Li</a>
+        <a href="https://www.instagram.com/jibin.j11?igsh=eGN5dGlhemZhbTh1" target="_blank" rel="noopener"
+          id="footer-ig" aria-label="Instagram">Ig</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cursor -->
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-follower" id="cursor-follower" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
